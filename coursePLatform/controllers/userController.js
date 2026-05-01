@@ -1,6 +1,6 @@
 exports.home = (req, res) => {
   if (req.cookies.user) {
-    res.send("Welcome back " + req.cookies.user);
+    res.send("Welcome" + req.cookies.user);
   } else {
     res.send("Welcome to course platform");
   }
